@@ -1,0 +1,8 @@
+.env
+logs/
+out/
+__pycache__/
+*.pyc
+.own_1c_pid
+.close_month.lock
+tools/last_dump.txt

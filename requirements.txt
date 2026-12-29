@@ -1,0 +1,8 @@
+﻿pywinauto==0.6.8
+python-dotenv==1.0.1
+requests==2.34.2
+Pillow==12.3.0
+# win32gui/win32api/win32ui — окна, снимок окна, виртуальный ввод
+pywin32==312
+# нужен pywinauto для backend="uia"
+comtypes==1.4.16
